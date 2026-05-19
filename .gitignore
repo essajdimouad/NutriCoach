@@ -1,0 +1,32 @@
+# Backend secrets
+backend/.env
+backend/firebase/serviceAccountKey.json
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/vector_db/
+
+# Android local files
+android/local.properties
+android/.gradle/
+android/build/
+android/**/build/
+android/.idea/workspace.xml
+android/.idea/caches/
+android/.idea/libraries/
+android/.idea/shelf/
+android/*.iml
+
+# Large videos
+video/*.mp4
+video/*.mov
+video/*.mkv
+video/*.avi
+video/*.webm
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+package com.example.nutricoach.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val HealthGreen = Color(0xFF4CAF50)
+val HealthBlue = Color(0xFF2196F3)
+val BackgroundLight = Color(0xFFF8F9FA)
+val SurfaceWhite = Color(0xFFFFFFFF)
+val TextDark = Color(0xFF212121)
+val TextGray = Color(0xFF757575)
+val ErrorRed = Color(0xFFD32F2F)
+
+val PrimaryGreen = Color(0xFF2E7D32)
+val SecondaryBlue = Color(0xFF0277BD)
+val TertiaryOrange = Color(0xFFEF6C00)
+val SoftPink = Color(0xFFF06292)
+
+val VitalitySurface = Color(0xFFF8F9FF)
+val VitalitySurfaceDim = Color(0xFFCBDBF5)
+val VitalitySurfaceLowest = Color(0xFFFFFFFF)
+val VitalitySurfaceLow = Color(0xFFEFF4FF)
+val VitalitySurfaceContainer = Color(0xFFE5EEFF)
+val VitalitySurfaceHigh = Color(0xFFDCE9FF)
+val VitalitySurfaceHighest = Color(0xFFD3E4FE)
+val VitalityOnSurface = Color(0xFF0B1C30)
+val VitalityOnSurfaceVariant = Color(0xFF3D4A3D)
+val VitalityOutline = Color(0xFF6D7B6C)
+val VitalityOutlineVariant = Color(0xFFBCCBB9)
+val VitalityPrimary = Color(0xFF006E2F)
+val VitalityPrimaryContainer = Color(0xFF22C55E)
+val VitalityOnPrimaryContainer = Color(0xFF004B1E)
+val VitalitySecondary = Color(0xFF006B5F)
+val VitalitySecondaryContainer = Color(0xFF6DF5E1)
+val VitalityOnSecondaryContainer = Color(0xFF006F64)
+val VitalityTertiary = Color(0xFF855300)
+val VitalityTertiaryContainer = Color(0xFFEF9900)

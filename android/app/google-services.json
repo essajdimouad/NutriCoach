@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482547365612",
+    "project_id": "nutricoach-3552f",
+    "storage_bucket": "nutricoach-3552f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482547365612:android:e8084c912549659fc3d7c9",
+        "android_client_info": {
+          "package_name": "com.example.nutricoach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO_c6GlpFHI8qBoQZT81x1jKD49F3Y8go"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
